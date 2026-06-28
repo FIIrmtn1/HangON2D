@@ -1,0 +1,67 @@
+# Unity generated
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/Logs/
+/UserSettings/
+/MemoryCaptures/
+
+# Asset Store tools
+/Assets/AssetStoreTools/
+
+# Plastic SCM
+/Assets/Plugins/PlasticSCM*/
+*.private
+*.private.meta
+
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+.gradle/
+.DS_Store*
+Thumbs.db
+Desktop.ini
+ExportedObj/
+.consulo/
+
+# Visual Studio / Rider generated
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Build outputs
+*.apk
+*.aab
+*.app
+*.unitypackage
+
+# Addressables
+**/Assets/AddressableAssetsData/*/*.bin*
+**/Assets/StreamingAssets/aa.meta
+**/Assets/StreamingAssets/aa/
+
+# Misc
+sysinfo.txt
+crashlytics-build.properties
+~UnityDirMonSyncFile~*
+
+# Environment variables (never commit real values)
+.env
+.env.local
