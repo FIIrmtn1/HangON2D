@@ -9,11 +9,20 @@ public class MainMenuController : MonoBehaviour
     VisualElement _confirmOverlay;
 
     Button _btnContinue;
+    Button _btnNewGame;
+    Button _btnSetting;
+    Button _btnExit;
+    Button _btnBack;
+    Button _btnConfirmYes;
+    Button _btnConfirmNo;
 
     Slider _sliderMusic;
     Label  _labelMusicVal;
     Slider _sliderSFX;
     Label  _labelSFXVal;
+
+    EventCallback<ChangeEvent<float>> _onMusicChanged;
+    EventCallback<ChangeEvent<float>> _onSFXChanged;
 
     void OnEnable()
     {
@@ -23,38 +32,63 @@ public class MainMenuController : MonoBehaviour
         _settingsPanel  = root.Q("settings-panel");
         _confirmOverlay = root.Q("confirm-overlay");
 
-        _btnContinue = root.Q<Button>("btn-continue");
-        root.Q<Button>("btn-newgame").clicked  += OnNewGame;
-        root.Q<Button>("btn-setting").clicked  += OnSetting;
-        root.Q<Button>("btn-exit").clicked     += OnExit;
-        _btnContinue.clicked                   += OnContinue;
+        _btnContinue   = root.Q<Button>("btn-continue");
+        _btnNewGame    = root.Q<Button>("btn-newgame");
+        _btnSetting    = root.Q<Button>("btn-setting");
+        _btnExit       = root.Q<Button>("btn-exit");
+        _btnBack       = root.Q<Button>("btn-back");
+        _btnConfirmYes = root.Q<Button>("btn-confirm-yes");
+        _btnConfirmNo  = root.Q<Button>("btn-confirm-no");
+
+        _btnContinue.clicked   += OnContinue;
+        _btnNewGame.clicked    += OnNewGame;
+        _btnSetting.clicked    += OnSetting;
+        _btnExit.clicked       += OnExit;
+        _btnBack.clicked       += ShowMain;
+        _btnConfirmYes.clicked += OnConfirmYes;
+        _btnConfirmNo.clicked  += ShowMain;
 
         _btnContinue.SetEnabled(SaveSystem.HasSave());
 
-        _sliderMusic    = root.Q<Slider>("slider-music");
-        _labelMusicVal  = root.Q<Label>("label-music-val");
-        _sliderSFX      = root.Q<Slider>("slider-sfx");
-        _labelSFXVal    = root.Q<Label>("label-sfx-val");
-        root.Q<Button>("btn-back").clicked     += ShowMain;
+        _sliderMusic   = root.Q<Slider>("slider-music");
+        _labelMusicVal = root.Q<Label>("label-music-val");
+        _sliderSFX     = root.Q<Slider>("slider-sfx");
+        _labelSFXVal   = root.Q<Label>("label-sfx-val");
 
         _sliderMusic.value = SaveSystem.GetMusicVol();
         _sliderSFX.value   = SaveSystem.GetSFXVol();
         UpdateVolumeLabels();
 
-        _sliderMusic.RegisterValueChangedCallback(e => {
+        _onMusicChanged = e => {
             SaveSystem.SetMusicVol(e.newValue);
             AudioListener.volume = e.newValue;
             _labelMusicVal.text  = Mathf.RoundToInt(e.newValue * 100) + "%";
-        });
-        _sliderSFX.RegisterValueChangedCallback(e => {
+        };
+        _onSFXChanged = e => {
             SaveSystem.SetSFXVol(e.newValue);
             _labelSFXVal.text = Mathf.RoundToInt(e.newValue * 100) + "%";
-        });
+        };
 
-        root.Q<Button>("btn-confirm-yes").clicked += OnConfirmYes;
-        root.Q<Button>("btn-confirm-no").clicked  += ShowMain;
+        _sliderMusic.RegisterValueChangedCallback(_onMusicChanged);
+        _sliderSFX.RegisterValueChangedCallback(_onSFXChanged);
 
         AudioListener.volume = SaveSystem.GetMusicVol();
+    }
+
+    void OnDisable()
+    {
+        if (_btnContinue   != null) _btnContinue.clicked   -= OnContinue;
+        if (_btnNewGame    != null) _btnNewGame.clicked    -= OnNewGame;
+        if (_btnSetting    != null) _btnSetting.clicked    -= OnSetting;
+        if (_btnExit       != null) _btnExit.clicked       -= OnExit;
+        if (_btnBack       != null) _btnBack.clicked       -= ShowMain;
+        if (_btnConfirmYes != null) _btnConfirmYes.clicked -= OnConfirmYes;
+        if (_btnConfirmNo  != null) _btnConfirmNo.clicked  -= ShowMain;
+
+        if (_sliderMusic != null && _onMusicChanged != null)
+            _sliderMusic.UnregisterValueChangedCallback(_onMusicChanged);
+        if (_sliderSFX != null && _onSFXChanged != null)
+            _sliderSFX.UnregisterValueChangedCallback(_onSFXChanged);
     }
 
     void ShowMain()
