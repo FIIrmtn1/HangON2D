@@ -1,0 +1,97 @@
+
+.suspicion-panel {
+    position: absolute;
+    left: 20px;
+    top: 20px;
+    width: 240px;
+    background-color: rgba(0,0,0,0.65);
+    padding: 8px;
+    border-radius: 6px;
+}
+
+.suspicion-title {
+    color: rgb(255, 220, 120);
+    font-size: 11px;
+    margin-bottom: 6px;
+    -unity-font-style: bold;
+}
+
+.bar-bg {
+    height: 18px;
+    background-color: rgba(30,30,30,0.9);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.bar-fill {
+    height: 100%;
+    width: 0%;
+    background-color: rgb(50, 200, 50);
+    border-radius: 4px;
+}
+
+.state-label {
+    position: absolute;
+    top: 20px;
+    left: 0;
+    right: 0;
+    font-size: 26px;
+    color: rgb(77, 230, 255);
+    -unity-font-style: bold;
+    -unity-text-align: upper-center;
+}
+
+.controls-panel {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    width: 350px;
+    background-color: rgba(0,0,0,0.5);
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.controls-label {
+    font-size: 13px;
+    color: rgba(255,255,255,0.8);
+    white-space: normal;
+}
+
+.controls-title {
+    font-size: 12px;
+    color: rgb(255, 220, 120);
+    -unity-font-style: bold;
+    margin-bottom: 4px;
+}
+
+.gameover-label {
+    position: absolute;
+    top: 45%;
+    left: 0;
+    right: 0;
+    font-size: 52px;
+    color: rgb(255, 60, 60);
+    -unity-font-style: bold;
+    -unity-text-align: upper-center;
+    display: none;
+}
+
+.gameover-visible {
+    display: flex;
+}
+
+.charge-label {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    font-size: 16px;
+    color: rgb(255, 200, 50);
+    -unity-font-style: bold;
+    -unity-text-align: upper-center;
+    display: none;
+}
+
+.charge-visible {
+    display: flex;
+}

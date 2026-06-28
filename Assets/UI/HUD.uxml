@@ -1,0 +1,27 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:Style src="HUD.uss" />
+
+    <!-- Suspicion Bar — top left -->
+    <ui:VisualElement name="suspicion-panel" class="suspicion-panel">
+        <ui:Label name="suspicion-title" text="&#9670; ENEMY SUSPICION" class="suspicion-title" />
+        <ui:VisualElement name="bar-bg" class="bar-bg">
+            <ui:VisualElement name="bar-fill" class="bar-fill" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+
+    <!-- State Label — top centre -->
+    <ui:Label name="state-label" text="MOVING" class="state-label" />
+
+    <!-- Charge sub-label — below state -->
+    <ui:Label name="charge-label" text="" class="charge-label" />
+
+    <!-- Controls — bottom left -->
+    <ui:VisualElement name="controls-panel" class="controls-panel">
+        <ui:Label name="controls-title" text="CONTROLS" class="controls-title" />
+        <ui:Label name="controls-label" class="controls-label"
+            text="WASD / Arrows — Move&#10;Right-Click — Hook to anchor (white dots)&#10;Hold SHIFT then release — Charged Dash&#10;Hold Q or SPACE — Freeze &amp; Blend (Quiet Hang)" />
+    </ui:VisualElement>
+
+    <!-- Game Over — centre screen (hidden by default) -->
+    <ui:Label name="gameover-label" text="CAUGHT!" class="gameover-label" />
+</ui:UXML>
