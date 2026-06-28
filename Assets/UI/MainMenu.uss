@@ -7,6 +7,9 @@
 }
 
 /* Sky gradient — overlaid full-screen */
+/* USS does not support CSS linear-gradient. Solid sky-blue used as placeholder.
+   To add a gradient, assign a gradient Texture2D to bg-gradient's background-image
+   via PanelSettings or a custom shader. */
 .bg-gradient {
     position: absolute;
     left: 0; top: 0; right: 0; bottom: 0;
@@ -24,7 +27,7 @@
 }
 
 .title-label {
-    font-size: 64px;
+    font-size: 72px;
     color: white;
     -unity-font-style: bold-and-italic;
     white-space: normal;
@@ -72,7 +75,7 @@
     background-color: rgba(40,80,140,0.9);
     border-radius: 20px;
     padding: 40px;
-    width: 420px;
+    width: 400px;
     flex-direction: column;
     align-items: stretch;
 }
