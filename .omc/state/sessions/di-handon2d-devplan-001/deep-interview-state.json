@@ -1,0 +1,15 @@
+{
+  "active": false,
+  "plan_path": ".omc/specs/deep-interview-handon2d-devplan.md",
+  "completed_at": "2026-06-30T00:00:00Z",
+  "current_ambiguity": 0.21,
+  "rounds_completed": 14,
+  "spec_path": ".omc/specs/deep-interview-handon2d-devplan.md",
+  "status": "COMPLETE_PENDING_APPROVAL",
+  "_meta": {
+    "mode": "deep-interview",
+    "sessionId": "di-handon2d-devplan-001",
+    "updatedAt": "2026-06-29T23:05:31.300Z",
+    "updatedBy": "state_write_tool"
+  }
+}

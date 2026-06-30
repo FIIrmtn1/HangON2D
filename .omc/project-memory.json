@@ -1,0 +1,202 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1782732618147,
+  "projectRoot": "C:\\Users\\FIIrm\\Handon2D",
+  "techStack": {
+    "languages": [],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "docs"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "Assets": {
+      "path": "Assets",
+      "purpose": "Static assets",
+      "fileCount": 13,
+      "lastAccessed": 1782732618114,
+      "keyFiles": [
+        "DefaultVolumeProfile.asset",
+        "DefaultVolumeProfile.asset.meta",
+        "InputSystem_Actions.inputactions",
+        "InputSystem_Actions.inputactions.meta",
+        "Scenes.meta"
+      ]
+    },
+    "bedroomAsset": {
+      "path": "bedroomAsset",
+      "purpose": null,
+      "fileCount": 26,
+      "lastAccessed": 1782732618115,
+      "keyFiles": [
+        "1BedFront.png",
+        "1BedSide.png",
+        "1CabinetBack.png",
+        "1CabinetFront.png",
+        "1CabinetSide.png"
+      ]
+    },
+    "docs": {
+      "path": "docs",
+      "purpose": "Documentation",
+      "fileCount": 0,
+      "lastAccessed": 1782732618115,
+      "keyFiles": []
+    },
+    "Library": {
+      "path": "Library",
+      "purpose": null,
+      "fileCount": 26,
+      "lastAccessed": 1782732618116,
+      "keyFiles": [
+        "AnnotationManager",
+        "ArtifactDB",
+        "ArtifactDB-lock",
+        "BuildPlayer.prefs",
+        "BuildProfileContext.asset"
+      ]
+    },
+    "Logs": {
+      "path": "Logs",
+      "purpose": null,
+      "fileCount": 9,
+      "lastAccessed": 1782732618117,
+      "keyFiles": [
+        "AssetImportWorker0-prev.log",
+        "AssetImportWorker0.log",
+        "AssetImportWorker1-prev.log",
+        "AssetImportWorker1.log",
+        "AssetImportWorker2-prev.log"
+      ]
+    },
+    "Packages": {
+      "path": "Packages",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1782732618117,
+      "keyFiles": [
+        "manifest.json",
+        "packages-lock.json"
+      ]
+    },
+    "ProjectSettings": {
+      "path": "ProjectSettings",
+      "purpose": null,
+      "fileCount": 26,
+      "lastAccessed": 1782732618118,
+      "keyFiles": [
+        "AudioManager.asset",
+        "ClusterInputManager.asset",
+        "DynamicsManager.asset",
+        "EditorBuildSettings.asset",
+        "EditorSettings.asset"
+      ]
+    },
+    "UserSettings": {
+      "path": "UserSettings",
+      "purpose": null,
+      "fileCount": 3,
+      "lastAccessed": 1782732618118,
+      "keyFiles": [
+        "EditorUserSettings.asset",
+        "Search.index",
+        "Search.settings"
+      ]
+    },
+    "Assets\\Scripts": {
+      "path": "Assets\\Scripts",
+      "purpose": "Build/utility scripts",
+      "fileCount": 22,
+      "lastAccessed": 1782732618119,
+      "keyFiles": [
+        "CameraFollow2D.cs",
+        "CameraFollow2D.cs.meta",
+        "EnemyFSM2D.cs"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "",
+      "accessCount": 2,
+      "lastAccessed": 1782773061066,
+      "type": "directory"
+    },
+    {
+      "path": "ignore.conf",
+      "accessCount": 1,
+      "lastAccessed": 1782650861055,
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "accessCount": 1,
+      "lastAccessed": 1782650884697,
+      "type": "file"
+    },
+    {
+      "path": "HangingOnTheLine_GDD_Full.md",
+      "accessCount": 1,
+      "lastAccessed": 1782733941311,
+      "type": "file"
+    },
+    {
+      "path": "DEV_ESSENTIALS.md",
+      "accessCount": 1,
+      "lastAccessed": 1782772803585,
+      "type": "file"
+    },
+    {
+      "path": "PRE_DEV_ESSENTIALS.md",
+      "accessCount": 1,
+      "lastAccessed": 1782772906891,
+      "type": "file"
+    },
+    {
+      "path": "Assets\\Scripts\\PlayerController2D.cs",
+      "accessCount": 1,
+      "lastAccessed": 1782773175712,
+      "type": "file"
+    },
+    {
+      "path": "Assets\\Scripts\\EnemyFSM2D.cs",
+      "accessCount": 1,
+      "lastAccessed": 1782773175721,
+      "type": "file"
+    },
+    {
+      "path": "Assets\\Scripts\\SaveSystem.cs",
+      "accessCount": 1,
+      "lastAccessed": 1782773175786,
+      "type": "file"
+    },
+    {
+      "path": "GAME_DEV_PLAN.md",
+      "accessCount": 1,
+      "lastAccessed": 1782774463543,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

@@ -1,0 +1,7 @@
+{
+  "tool_name": "mcp__UnityMCP__refresh_unity",
+  "tool_input_preview": "{\"force_recompile\":\"false\"}",
+  "error": "1 validation error for call[refresh_unity]\nforce_recompile\n  Unexpected keyword argument [type=unexpected_keyword_argument, input_value='false', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/unexpected_keyword_argument",
+  "timestamp": "2026-06-27T11:25:49.794Z",
+  "retry_count": 1
+}
